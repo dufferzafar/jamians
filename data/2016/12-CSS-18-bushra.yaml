@@ -1,0 +1,24 @@
+roll_number: "12-CSS-18"
+name: "Bushra Khan"
+linkedin: "https://www.linkedin.com/in/bushra-khan-37a512145/"
+
+timeline:
+  - date: "2016-06"
+    city: "Noida"
+    country: "India"
+    comment: "Started at ElectrifAi"
+
+  - date: "2018-07"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Goldman Sachs as Java Developer"
+
+  - date: "2021-03"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Fortanix as Software Development Engineer"
+
+  - date: "2024-02"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Apple as Software Development Engineer"

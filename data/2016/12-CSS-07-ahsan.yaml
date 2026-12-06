@@ -1,0 +1,29 @@
+roll_number: "12-CSS-07"
+name: "Ahsan Kamal"
+linkedin: "https://www.linkedin.com/in/ahsan-kamal-239976a2/"
+
+timeline:
+  - date: "2016-06"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Started at PayU"
+
+  - date: "2018-05"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Joined GO-MMT as Senior Software Engineer-1"
+
+  - date: "2020"
+    city: "Halifax"
+    country: "Canada"
+    comment: "Master of Applied Computer Science at Dalhousie University"
+
+  - date: "2021-01"
+    city: "Halifax"
+    country: "Canada"
+    comment: "Joined Bluedrop Training & Simulation as Web App Programmer"
+
+  - date: "2021-05"
+    city: "Ottawa"
+    country: "Canada"
+    comment: "Joined Akamai Technologies as Software Engineer 2"

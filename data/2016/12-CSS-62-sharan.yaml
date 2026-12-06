@@ -1,0 +1,29 @@
+roll_number: "12-CSS-62"
+name: "Sharan Agrawal"
+linkedin: "https://www.linkedin.com/in/sharan-a-6a141262/"
+
+timeline:
+  - date: "2016"
+    city: "New York"
+    country: "USA"
+    comment: "Master's in Computer Science at New York University"
+
+  - date: "2017-06"
+    city: "Memphis"
+    country: "USA"
+    comment: "Software Development Intern at FedEx"
+
+  - date: "2018-07"
+    city: "New York"
+    country: "USA"
+    comment: "Joined Bloomberg LP as Software Engineer"
+
+  - date: "2020-08"
+    city: "Seattle"
+    country: "USA"
+    comment: "Joined Amazon as Software Engineer"
+
+  - date: "2022-11"
+    city: "Seattle"
+    country: "USA"
+    comment: "Joined DoorDash as Machine Learning Engineer"

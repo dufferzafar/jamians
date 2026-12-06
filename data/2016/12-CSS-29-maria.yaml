@@ -1,0 +1,29 @@
+roll_number: "12-CSS-29"
+name: "Maria Khan"
+linkedin: "https://www.linkedin.com/in/mariakhan16/"
+
+timeline:
+  - date: "2016-06"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Started at mroads"
+
+  - date: "2018-03"
+    city: "San Francisco"
+    country: "USA"
+    comment: "Joined AppDirect as Software Engineer"
+
+  - date: "2019-10"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Myntra Jabong as Software Engineer"
+
+  - date: "2021-06"
+    city: "Mountain View"
+    country: "USA"
+    comment: "Joined Oracle as Senior Software Engineer"
+
+  - date: "2023-12"
+    city: "Mountain View"
+    country: "USA"
+    comment: "Joined Oracle Cloud Infrastructure as Senior Software Engineer"

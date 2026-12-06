@@ -1,0 +1,24 @@
+roll_number: "12-CSS-58"
+name: "Sarthak Jain"
+linkedin: "https://www.linkedin.com/in/sarthakjain194/"
+
+timeline:
+  - date: "2017"
+    city: "Pune"
+    country: "India"
+    comment: "Joined Symbiosis Centre for MBA"
+
+  - date: "2018-04"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Summer Intern at Perfetti Van Melle"
+
+  - date: "2019-07"
+    city: "Gurugram"
+    country: "India"
+    comment: "Joined BD as Management Trainee (Marketing)"
+
+  - date: "2020-10"
+    city: "Gurugram"
+    country: "India"
+    comment: "Promoted to Senior Area Sales Manager at BD"

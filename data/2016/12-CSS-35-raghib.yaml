@@ -1,0 +1,19 @@
+roll_number: "12-CSS-35"
+name: "Mohd Raghib Khan"
+linkedin: "https://www.linkedin.com/in/raghib-khan-688403120/"
+
+timeline:
+  - date: "2017-12"
+    city: "Noida"
+    country: "India"
+    comment: "Started at Info Edge India Ltd"
+
+  - date: "2021-08"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined Deloitte as Solution Advisor"
+
+  - date: "2023-06"
+    city: "New Delhi"
+    country: "India"
+    comment: "Promoted to Lead Solution Advisor at Deloitte"

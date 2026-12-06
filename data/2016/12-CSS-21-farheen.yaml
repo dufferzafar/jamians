@@ -1,0 +1,19 @@
+roll_number: "12-CSS-21"
+name: "Farheen Nilofer"
+linkedin: "https://www.linkedin.com/in/farheen-nilofer-58a5b9a5/"
+
+timeline:
+  - date: "2016-04"
+    city: "Noida"
+    country: "India"
+    comment: "Started at Info Edge India Ltd"
+
+  - date: "2018-11"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Joined Delhivery as SDE 2"
+
+  - date: "2021-02"
+    city: "Hyderabad"
+    country: "India"
+    comment: "Joined Microsoft as Software Engineer 2"

@@ -1,0 +1,34 @@
+roll_number: "12-CSS-03"
+name: "Abhishek Bhatnagar"
+linkedin: "https://www.linkedin.com/in/abhishek-bhatnagar-63b669117/"
+
+timeline:
+  - date: "2016-07"
+    city: "Greater Noida"
+    country: "India"
+    comment: "Started at Wipro"
+
+  - date: "2018-08"
+    city: "Noida"
+    country: "India"
+    comment: "Joined HCL Technologies as Associate Consultant"
+
+  - date: "2020-05"
+    city: "Pune"
+    country: "India"
+    comment: "Joined Infosys as Senior Associate Consultant"
+
+  - date: "2021-09"
+    city: "India"
+    country: "India"
+    comment: "Joined IBM as Packaging Specialist"
+
+  - date: "2023-07"
+    city: "India"
+    country: "India"
+    comment: "Joined Tech Mahindra as Technical Lead"
+
+  - date: "2024-06"
+    city: "India"
+    country: "India"
+    comment: "Joined Accenture as Associate Manager"

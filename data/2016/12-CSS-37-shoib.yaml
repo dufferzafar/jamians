@@ -1,0 +1,19 @@
+roll_number: "12-CSS-37"
+name: "Mohd Shoib Khan"
+linkedin: "https://www.linkedin.com/in/mohd-shoib-khan-022a49201/"
+
+timeline:
+  - date: "2016-10"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Started at Tata Consultancy Services"
+
+  - date: "2022-07"
+    city: "Noida"
+    country: "India"
+    comment: "Joined PwC as Software Developer"
+
+  - date: "2024-10"
+    city: "Noida"
+    country: "India"
+    comment: "Joined Genpact as Software Developer"

@@ -1,0 +1,44 @@
+roll_number: "12-CSS-57"
+name: "Sarah Masud"
+linkedin: "https://www.linkedin.com/in/sarahmasud/"
+
+timeline:
+  - date: "2016-06"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Red Hat as Data Science Intern"
+
+  - date: "2016-11"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Promoted to Associate Software Engineer at Red Hat"
+
+  - date: "2017-08"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Promoted to Data Scientist at Red Hat"
+
+  - date: "2019-08"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined Laboratory for Computational Social Systems, IIIT-Delhi as Research Associate"
+
+  - date: "2020"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined IIIT Delhi for PhD in Computer Science"
+
+  - date: "2021-01"
+    city: "New Delhi"
+    country: "India"
+    comment: "Graduate Teaching Assistant at IIIT Delhi"
+
+  - date: "2023-05"
+    city: "Munich"
+    country: "Germany"
+    comment: "Visiting Researcher at Technical University of Munich"
+
+  - date: "2024-09"
+    city: "Copenhagen"
+    country: "Denmark"
+    comment: "Joined University of Copenhagen as Postdoctoral Researcher"

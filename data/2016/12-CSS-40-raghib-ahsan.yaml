@@ -1,0 +1,24 @@
+roll_number: "12-CSS-40"
+name: "Muhammad Raghib Ahsan"
+linkedin: "https://www.linkedin.com/in/raghib-ahsan/"
+
+timeline:
+  - date: "2016-07"
+    city: "Noida"
+    country: "India"
+    comment: "Started at GlobalLogic"
+
+  - date: "2017-11"
+    city: "Noida"
+    country: "India"
+    comment: "Promoted to Senior Software Engineer at GlobalLogic"
+
+  - date: "2019-02"
+    city: "Delhi"
+    country: "India"
+    comment: "Joined Sentieo as Senior Software Engineer"
+
+  - date: "2022-06"
+    city: "Delhi"
+    country: "India"
+    comment: "Promoted to Lead Software Engineer at Sentieo"

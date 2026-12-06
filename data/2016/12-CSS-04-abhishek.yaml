@@ -1,0 +1,14 @@
+roll_number: "12-CSS-04"
+name: "Abhishek Joshi"
+linkedin: "https://www.linkedin.com/in/abhjoshi8/"
+
+timeline:
+  - date: "2017"
+    city: "Kanpur"
+    country: "India"
+    comment: "MS at Indian Institute of Technology Kanpur"
+
+  - date: "2019"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Samsung R&D Institute as Chief Engineer"

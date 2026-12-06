@@ -1,0 +1,29 @@
+roll_number: "12-CSS-45"
+name: "Rahul Mehra"
+linkedin: "https://www.linkedin.com/in/rahul-mehra-delhi/"
+
+timeline:
+  - date: "2016-07"
+    city: "New Delhi"
+    country: "India"
+    comment: "Started at Kormoan Design Services"
+
+  - date: "2018-03"
+    city: "Gurugram"
+    country: "India"
+    comment: "Joined VMock as Frontend Engineer"
+
+  - date: "2021-10"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "Joined Love, Bonito as Senior Frontend Engineer"
+
+  - date: "2023-03"
+    city: "Gurugram"
+    country: "India"
+    comment: "Joined RICS as Lead Developer"
+
+  - date: "2023-10"
+    city: "Mumbai"
+    country: "India"
+    comment: "Joined Chatterjee Group as Lead Frontend Engineer"

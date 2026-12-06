@@ -1,0 +1,29 @@
+roll_number: "12-CSS-02"
+name: "Abdul Wajid Nasar"
+linkedin: "https://www.linkedin.com/in/abdul-wajid-4b4b26a3/"
+
+timeline:
+  - date: "2016-07"
+    city: "Noida"
+    country: "India"
+    comment: "Started at GlobalLogic"
+
+  - date: "2019"
+    city: "New Delhi"
+    country: "India"
+    comment: "M.Tech at IIIT Delhi"
+
+  - date: "2021-06"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Guise.AI as Machine Learning Engineer"
+
+  - date: "2021-12"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined NetApp as Member Of Technical Staff 2"
+
+  - date: "2025-07"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Promoted to Member Of Technical Staff 3 at NetApp"

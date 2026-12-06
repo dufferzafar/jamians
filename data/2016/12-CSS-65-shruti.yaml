@@ -1,0 +1,19 @@
+roll_number: "12-CSS-65"
+name: "Shruti Khurana"
+linkedin: "https://www.linkedin.com/in/shruti19/"
+
+timeline:
+  - date: "2016"
+    city: "Irvine"
+    country: "USA"
+    comment: "Master's in Computer Science at UC Irvine"
+
+  - date: "2017-06"
+    city: "Irvine"
+    country: "USA"
+    comment: "Software Development Engineer Intern at Zillow Group"
+
+  - date: "2018-03"
+    city: "Redmond"
+    country: "USA"
+    comment: "Joined Microsoft as Software Engineer"

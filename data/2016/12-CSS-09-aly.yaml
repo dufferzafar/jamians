@@ -1,0 +1,29 @@
+roll_number: "12-CSS-09"
+name: "Aly Akhtar"
+linkedin: "https://www.linkedin.com/in/alyakhtar/"
+
+timeline:
+  - date: "2016"
+    city: "Boston"
+    country: "USA"
+    comment: "Master's in Computer Science at Northeastern University"
+
+  - date: "2018-01"
+    city: "Cambridge"
+    country: "USA"
+    comment: "Joined Philips as Software Developer"
+
+  - date: "2019-01"
+    city: "Cambridge"
+    country: "USA"
+    comment: "Promoted to Software Engineer at Philips"
+
+  - date: "2022-01"
+    city: "New York"
+    country: "USA"
+    comment: "Joined Tomorrow Health as Software Engineer"
+
+  - date: "2024-04"
+    city: "Hicksville"
+    country: "USA"
+    comment: "Joined Oracle as Sr. Cloud Engineer"

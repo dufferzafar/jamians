@@ -1,0 +1,54 @@
+roll_number: "12-CSS-71"
+name: "Syed Ashar Javed"
+linkedin: "https://www.linkedin.com/in/linkedinashar/"
+
+timeline:
+  - date: "2016-06"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined Cube26 as Research Engineer"
+
+  - date: "2017-03"
+    city: "Hyderabad"
+    country: "India"
+    comment: "Research Assistant at IIIT Hyderabad"
+
+  - date: "2018"
+    city: "Pittsburgh"
+    country: "USA"
+    comment: "Master's in Computer Vision at Carnegie Mellon University"
+
+  - date: "2019-01"
+    city: "Sunnyvale"
+    country: "USA"
+    comment: "Student Researcher at Amazon Lab126"
+
+  - date: "2019-05"
+    city: "Boston"
+    country: "USA"
+    comment: "Machine Learning Intern at PathAI"
+
+  - date: "2020-02"
+    city: "Boston"
+    country: "USA"
+    comment: "Joined PathAI as Machine Learning Engineer"
+
+  - date: "2021-04"
+    city: "Boston"
+    country: "USA"
+    comment: "Promoted to Machine Learning Engineer II at PathAI"
+
+  - date: "2022-08"
+    city: "Boston"
+    country: "USA"
+    comment: "Promoted to Senior Machine Learning Engineer at PathAI"
+
+  - date: "2024-02"
+    city: "Boston"
+    country: "USA"
+    comment: "Promoted to Staff Machine Learning Engineer at PathAI"
+
+  - date: "2025-04"
+    city: "Seattle"
+    country: "USA"
+    comment: "Promoted to Associate Director of ML at PathAI"

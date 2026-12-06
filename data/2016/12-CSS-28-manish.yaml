@@ -1,0 +1,39 @@
+roll_number: "12-CSS-28"
+name: "Manish Malik"
+linkedin: "https://www.linkedin.com/in/manishmalikkvs/"
+
+timeline:
+  - date: "2016-07"
+    city: "Noida"
+    country: "India"
+    comment: "Started at Adobe"
+
+  - date: "2016"
+    city: "Stanford"
+    country: "USA"
+    comment: "Stanford Advanced Computer Security Certificate"
+
+  - date: "2017"
+    city: "Atlanta"
+    country: "USA"
+    comment: "MS in Computer Science at Georgia Institute of Technology"
+
+  - date: "2018-09"
+    city: "Palo Alto"
+    country: "USA"
+    comment: "Joined VMware as Member of Technical Staff"
+
+  - date: "2021-09"
+    city: "San Francisco"
+    country: "USA"
+    comment: "Joined Salesforce as Senior Member of Technical Staff"
+
+  - date: "2025-02"
+    city: "San Francisco"
+    country: "USA"
+    comment: "Promoted to Lead Member of Technical Staff at Salesforce"
+
+  - date: "2025-08"
+    city: "Bangalore"
+    country: "India"
+    comment: "Joined Atlassian as Senior Software Engineer"

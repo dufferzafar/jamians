@@ -1,0 +1,19 @@
+roll_number: "12-CSS-17"
+name: "Azhan Alam"
+linkedin: "https://www.linkedin.com/in/azhan-alam-3bb8ab80/"
+
+timeline:
+  - date: "2018-11"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Started at Wipro"
+
+  - date: "2022-03"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined HCL Technologies as Senior Software Engineer"
+
+  - date: "2023-03"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Accenture as Senior Software Engineer"

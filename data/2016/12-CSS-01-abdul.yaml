@@ -1,0 +1,34 @@
+roll_number: "12-CSS-01"
+name: "Abdul Karim"
+linkedin: "https://www.linkedin.com/in/abdul-karim-03594694/"
+
+timeline:
+  - date: "2016-08"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Started at Tata Consultancy Services"
+
+  - date: "2017-08"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Promoted to Assistant System Engineer at Tata Consultancy Services"
+
+  - date: "2018-08"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Promoted to System Engineer at Tata Consultancy Services"
+
+  - date: "2021-01"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Promoted to IT Analyst at Tata Consultancy Services"
+
+  - date: "2022-05"
+    city: "Noida"
+    country: "India"
+    comment: "Joined HCLTech as Technical Lead"
+
+  - date: "2022-10"
+    city: "Noida"
+    country: "India"
+    comment: "Promoted to Senior Technical Lead at HCLTech"

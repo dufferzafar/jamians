@@ -1,0 +1,24 @@
+roll_number: "12-CSS-10"
+name: "Aman Arora"
+linkedin: "https://www.linkedin.com/in/arora16aman/"
+
+timeline:
+  - date: "2016-06"
+    city: "New Delhi"
+    country: "India"
+    comment: "Started at Adobe"
+
+  - date: "2021"
+    city: "Bloomington"
+    country: "USA"
+    comment: "MBA at Indiana University Bloomington"
+
+  - date: "2023-08"
+    city: "Bellevue"
+    country: "USA"
+    comment: "Joined Amazon Web Services as Sr. Product Manager - Tech"
+
+  - date: "2024-08"
+    city: "Bellevue"
+    country: "USA"
+    comment: "Promoted to Sr. Product Manager Tech - External Services at Amazon Web Services"

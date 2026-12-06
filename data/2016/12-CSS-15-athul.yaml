@@ -1,0 +1,39 @@
+roll_number: "12-CSS-15"
+name: "Athul Biju"
+linkedin: "https://www.linkedin.com/in/athulbiju/"
+
+timeline:
+  - date: "2017-10"
+    city: "Faridabad"
+    country: "India"
+    comment: "Joined Syndicate Bank as Assistant Manager"
+
+  - date: "2017-12"
+    city: "Chennai"
+    country: "India"
+    comment: "Joined State Bank of India as Assistant Manager"
+
+  - date: "2020-01"
+    city: "Sivakasi"
+    country: "India"
+    comment: "Promoted to Deputy Manager at State Bank of India"
+
+  - date: "2022"
+    city: "Montréal"
+    country: "Canada"
+    comment: "MBA at HEC Montréal"
+
+  - date: "2023-12"
+    city: "Victoria"
+    country: "Canada"
+    comment: "Joined BC Public Service as Finance And Program Analyst"
+
+  - date: "2025-02"
+    city: "Victoria"
+    country: "Canada"
+    comment: "Promoted to Evaluation And Compliance Analyst at BC Public Service"
+
+  - date: "2025-09"
+    city: "Edmonton"
+    country: "Canada"
+    comment: "Joined Government of Alberta as Provincial Financial Specialist"

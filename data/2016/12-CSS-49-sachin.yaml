@@ -1,0 +1,29 @@
+roll_number: "12-CSS-49"
+name: "Sachin Sharma"
+linkedin: "https://www.linkedin.com/in/sachinsharma62/"
+
+timeline:
+  - date: "2016-07"
+    city: "Pune"
+    country: "India"
+    comment: "Joined HSBC as Trainee Software Engineer"
+
+  - date: "2017-01"
+    city: "Pune"
+    country: "India"
+    comment: "Promoted to Data Scientist at HSBC"
+
+  - date: "2020-01"
+    city: "Pune"
+    country: "India"
+    comment: "Promoted to Senior Data Scientist at HSBC"
+
+  - date: "2022-04"
+    city: "Gurugram"
+    country: "India"
+    comment: "Joined American Express as Manager - Data Science"
+
+  - date: "2024-05"
+    city: "Gurugram"
+    country: "India"
+    comment: "Promoted to Senior Product Manager - Generative AI at American Express"

@@ -1,0 +1,34 @@
+roll_number: "12-CSS-19"
+name: "Chaitanya Gupta"
+linkedin: "https://www.linkedin.com/in/chait/"
+
+timeline:
+  - date: "2016-06"
+    city: "Noida"
+    country: "India"
+    comment: "Started at OperaSolutions"
+
+  - date: "2017"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "MS in Computer Science at National University of Singapore"
+
+  - date: "2018-05"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "Data Science Intern at Seagate Technology"
+
+  - date: "2019-04"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "Joined Lucence as Data Scientist"
+
+  - date: "2021-09"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "Joined ResMed as Machine Learning Engineer"
+
+  - date: "2024-10"
+    city: "Singapore"
+    country: "Singapore"
+    comment: "Joined SAP as AI SAP"

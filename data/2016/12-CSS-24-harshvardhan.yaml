@@ -1,0 +1,14 @@
+roll_number: "12-CSS-24"
+name: "Harshvardhan Vashishtha"
+linkedin: "https://www.linkedin.com/in/harshvardhan-vashishtha-90a265a4/"
+
+timeline:
+  - date: "2016-07"
+    city: "Noida"
+    country: "India"
+    comment: "Started at GlobalLogic"
+
+  - date: "2019-01"
+    city: "Lucknow"
+    country: "India"
+    comment: "Joined State Bank of India as Deputy Manager"

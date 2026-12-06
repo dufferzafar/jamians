@@ -1,0 +1,34 @@
+roll_number: "12-CSS-51"
+name: "Saif Ahmed Khan"
+linkedin: "https://www.linkedin.com/in/saifahmedkhan9/"
+
+timeline:
+  - date: "2016-12"
+    city: "Noida"
+    country: "India"
+    comment: "Started at Tata Consultancy Services"
+
+  - date: "2019-12"
+    city: "Noida"
+    country: "India"
+    comment: "Joined Accenture as Software Engineer"
+
+  - date: "2021-01"
+    city: "Noida"
+    country: "India"
+    comment: "Promoted to Senior Software Engineer at Accenture"
+
+  - date: "2022-02"
+    city: "Noida"
+    country: "India"
+    comment: "Joined KNNX Corp as Senior Software Engineer"
+
+  - date: "2024-06"
+    city: "Noida"
+    country: "India"
+    comment: "Joined InfiniSync Consulting as Solutions Architect"
+
+  - date: "2025-04"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined RockWallet as Technical Lead"

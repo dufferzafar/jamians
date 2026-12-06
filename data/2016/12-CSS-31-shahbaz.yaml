@@ -1,0 +1,19 @@
+roll_number: "12-CSS-31"
+name: "Md Shahbaz Ahmad"
+linkedin: "https://www.linkedin.com/in/md-shahbaz-ahmad-0ab616b0/"
+
+timeline:
+  - date: "2017-04"
+    city: "New Delhi"
+    country: "India"
+    comment: "Started at Ketchupp as Backend Developer"
+
+  - date: "2017-10"
+    city: "Noida"
+    country: "India"
+    comment: "Joined Info Edge India Ltd as Software Engineer"
+
+  - date: "2018-12"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Joined Cashify as Senior Software Engineer"

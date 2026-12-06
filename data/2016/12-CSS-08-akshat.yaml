@@ -1,0 +1,19 @@
+roll_number: "12-CSS-08"
+name: "Akshat Jindal"
+linkedin: "https://www.linkedin.com/in/akshat-jindal-457329129/"
+
+timeline:
+  - date: "2019-02"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Started at Ninjacart"
+
+  - date: "2019-11"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Ola Electric as Senior Software Engineer"
+
+  - date: "2021-06"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined noon as Software Development Engineer 3"

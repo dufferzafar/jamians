@@ -1,0 +1,34 @@
+roll_number: "12-CSS-30"
+name: "Md Mehrab Alam"
+linkedin: "https://www.linkedin.com/in/iammehrabalam/"
+
+timeline:
+  - date: "2016-06"
+    city: "New Delhi"
+    country: "India"
+    comment: "Started at Cube26 as Backend Developer"
+
+  - date: "2017-08"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Joined Delhivery as Software Developer"
+
+  - date: "2018-07"
+    city: "Gurgaon"
+    country: "India"
+    comment: "Promoted to Senior Software Developer at Delhivery"
+
+  - date: "2019-12"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Flipkart as Software Development Engineer II"
+
+  - date: "2021-03"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Promoted to Software Development Engineer III at Flipkart"
+
+  - date: "2023-03"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Promoted to Software Development Engineer IV at Flipkart"

@@ -1,0 +1,24 @@
+roll_number: "12-CSS-47"
+name: "Rehan Raza"
+linkedin: "https://www.linkedin.com/in/rehan-raza-668858189/"
+
+timeline:
+  - date: "2016-06"
+    city: "Delhi"
+    country: "India"
+    comment: "Started at NEC Technologies"
+
+  - date: "2017-01"
+    city: "Bengaluru"
+    country: "India"
+    comment: "Joined Tata Consultancy Services as Assistant System Engineer"
+
+  - date: "2022-01"
+    city: "Mumbai"
+    country: "India"
+    comment: "Joined Greeksoft Technologies as Technical Specialist"
+
+  - date: "2023-05"
+    city: "Mumbai"
+    country: "India"
+    comment: "Joined AlphaCentrix as Technical System Analyst"

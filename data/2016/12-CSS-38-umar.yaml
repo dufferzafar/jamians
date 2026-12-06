@@ -1,0 +1,29 @@
+roll_number: "12-CSS-38"
+name: "Mohd Umar Hasan"
+linkedin: "https://www.linkedin.com/in/umar93hasan/"
+
+timeline:
+  - date: "2016-10"
+    city: "Noida"
+    country: "India"
+    comment: "Joined Mobiquest Mobile Technologies as Mobile Application Developer"
+
+  - date: "2017-03"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined Tata Consultancy Services as Assistant Software Engineer"
+
+  - date: "2018"
+    city: "Boston"
+    country: "USA"
+    comment: "MS in Computer Science at Northeastern University"
+
+  - date: "2019-06"
+    city: "Boston"
+    country: "USA"
+    comment: "Software Engineer Intern at Granite Telecommunications"
+
+  - date: "2020-08"
+    city: "Austin"
+    country: "USA"
+    comment: "Joined Zynga as Software Engineer"

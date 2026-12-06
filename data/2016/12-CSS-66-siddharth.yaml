@@ -1,0 +1,14 @@
+roll_number: "12-CSS-66"
+name: "Siddharth Sukhija"
+linkedin: "https://www.linkedin.com/in/siddharth-sukhija-4a0978a2/"
+
+timeline:
+  - date: "2016"
+    city: "Manchester"
+    country: "United Kingdom"
+    comment: "MSc in Advanced Computer Science at University of Manchester"
+
+  - date: "2019"
+    city: "New Delhi"
+    country: "India"
+    comment: "Joined Analyttica Datalab as Data Scientist"

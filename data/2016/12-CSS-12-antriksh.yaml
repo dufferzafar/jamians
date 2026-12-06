@@ -1,0 +1,24 @@
+roll_number: "12-CSS-12"
+name: "Antriksh Agarwal"
+linkedin: "https://www.linkedin.com/in/learningantriksh/"
+
+timeline:
+  - date: "2016"
+    city: "Richardson"
+    country: "USA"
+    comment: "Master's in Computer Science at University of Texas at Dallas"
+
+  - date: "2018-05"
+    city: "Dallas"
+    country: "USA"
+    comment: "Joined Sam's Club as Software Engineer"
+
+  - date: "2020-08"
+    city: "Seattle"
+    country: "USA"
+    comment: "Joined Microsoft as Software Engineer"
+
+  - date: "2023-04"
+    city: "Seattle"
+    country: "USA"
+    comment: "Joined Uber as Software Engineer"

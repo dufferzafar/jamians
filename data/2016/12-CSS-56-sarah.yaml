@@ -1,0 +1,34 @@
+roll_number: "12-CSS-56"
+name: "Sarah Khan"
+linkedin: "https://www.linkedin.com/in/sarah-khan-b901b8b9/"
+
+timeline:
+  - date: "2016-07"
+    city: "Noida"
+    country: "India"
+    comment: "Started at Adobe"
+
+  - date: "2018-01"
+    city: "Noida"
+    country: "India"
+    comment: "Promoted to Software Engineer 2 at Adobe"
+
+  - date: "2019-04"
+    city: "Bonn"
+    country: "Germany"
+    comment: "Joined University of Bonn for Masters in Computer Science"
+
+  - date: "2019-08"
+    city: "Sankt Augustine"
+    country: "Germany"
+    comment: "Joined Sidact gmbh as Work Student Software Developer"
+
+  - date: "2020-12"
+    city: "Wachtberg"
+    country: "Germany"
+    comment: "Joined Fraunhofer FKIE as Student Research Assistant"
+
+  - date: "2022-08"
+    city: "Cologne"
+    country: "Germany"
+    comment: "Joined buynomics as Machine Learning Engineer"
